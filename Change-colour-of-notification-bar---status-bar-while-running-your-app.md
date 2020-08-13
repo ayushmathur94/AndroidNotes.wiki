@@ -1,0 +1,2 @@
+see link below <br>
+[see here](https://stackoverflow.com/questions/39341818/how-to-change-the-color-of-the-status-bar-in-android/39341866#:~:text=You%20can%20change%20it%20by,xml.&text=On%20API%20level%2021%2B%20you%20can%20also%20use%20the%20Window.&text=For%20this%20to%20take%20effect,system%20bar%20backgrounds%20with%20WindowManager.)
